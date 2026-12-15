@@ -5,9 +5,8 @@ Files:
   privacy.html - Privacy policy DRAFT requiring verification
 
 BEFORE PUBLISHING:
-1. Replace support@example.com in BOTH HTML files with a working support email.
-2. Review and correct privacy.html against actual app and third-party SDK behavior.
-3. Verify FAQ features against the shipped build.
+1. Review and correct privacy.html against actual app and third-party SDK behavior.
+2. Verify FAQ features against the shipped build.
 
 DEPLOY:
 1. Create a public GitHub repository called TaskSheetStudioLSA-Support.
